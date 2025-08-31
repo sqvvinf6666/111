@@ -1,0 +1,32 @@
+{
+  "BALANCE": 0,
+  "ACTIVE": true,
+  "LAST_MENU_MESSAGE_ID": 70,
+  "PROFILES": [
+    {
+      "NAME": "Sex",
+      "MIN_PRICE": 500,
+      "MAX_PRICE": 5000,
+      "MIN_SUPPLY": 1000,
+      "MAX_SUPPLY": 150000,
+      "LIMIT": 5300,
+      "COUNT": 100,
+      "TARGET_USER_ID": null,
+      "TARGET_CHAT_ID": "@supergiftse",
+      "TARGET_TYPE": "channel",
+      "SENDER": "userbot",
+      "BOUGHT": 0,
+      "SPENT": 0,
+      "DONE": false
+    }
+  ],
+  "USERBOT": {
+    "API_ID": 27640166,
+    "API_HASH": "b364a4b437d6bf931282e01819a8064e",
+    "PHONE": "+46766293379",
+    "USER_ID": 6831903905,
+    "USERNAME": "moorrix",
+    "BALANCE": 5232,
+    "ENABLED": true
+  }
+}
